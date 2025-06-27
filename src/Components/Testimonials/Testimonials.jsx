@@ -81,7 +81,7 @@ const Testimonials = () => {
   return (
     <>  
       <div className="py-10">
-  <div className="container">
+  <div data-aos="fade-up"  className="container">
     {/* Testimonials Section */}
     <div className="grid grid-cols-1 max-w-screen-xl mx-auto gap-6 overflow-hidden">
       <Slider 

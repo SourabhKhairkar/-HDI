@@ -81,17 +81,17 @@ const Services = () => {
             <div className="containter">
                 {/* Header Section */}
                 <div className='pb-12 text-center space-y-3'>
-                    <h1 className='text-3xl font-semibold text-violet-950 dark:text-primary'>
+                    <h1 data-aos="fade-up" className='text-3xl font-semibold text-violet-950 dark:text-primary'>
                         Tailored Digital Marketing Services for Every Industry
                     </h1>
-                    <p>
+                    <p data-aos="fade-up" data-aos-delay="300">
                         Empowering creators, businesses, and organizations with customized strategies to drive growth, engagement, and success across digital platforms.
                     </p>
                 </div>
                 {/* Card Section */}
               <div className='grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6'>
     {skillsData.map((skill) => (
-        <div 
+        <div  data-aos="fade-up" data-aos-delay={skill.aosDelay}
             key={skill.name} 
             className="card group relative bg-green-50/30 dark:bg-gray-800 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 ease-in-out transform hover:-translate-y-1.5 p-6 border border-green-100 dark:border-gray-700 hover:border-green-300 dark:hover:border-green-400/50 overflow-hidden"
         >
@@ -122,7 +122,7 @@ const Services = () => {
     ))}
 </div>
             {/* Button Section */}
-            <div className='text-center mt-4 sm:mt-8'>
+            <div data-aos="fade-up" data-aos-delay="700" data-aos-offset="900" className='text-center mt-4 sm:mt-8'>
                 <button className='btn-primary'>Learn more</button>
             </div>
 

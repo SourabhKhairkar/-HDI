@@ -10,10 +10,10 @@ const BrandLogo = () => {
         <>
         <div className="dark:bg-gray-900 dark:text-white">
             <div className="container py-12  ">
-                <h1 className='text-center' >
+                <h1 data-aos="fade-up" className='text-center' >
                     Powering Next-Gen Companies
                 </h1>
-                <div className="relative overflow-hidden py-4">
+                <div data-aos="fade-up"data-aos-delay="300" className="relative overflow-hidden py-4">
                     <div className="animate-slide flex gap-12 whitespace-nowrap">
                         {/* First set of logos */}
                         {[Brand1, Brand2, Brand3, Brand4, Brand5, Brand6].map((brand, index) => (

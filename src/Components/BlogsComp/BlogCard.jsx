@@ -1,9 +1,11 @@
 import React from 'react'
 import {FaArrowRight} from 'react-icons/fa6'
-const BlogCard = ({image, title, description}) => {
+const BlogCard = ({image, title, description,aosDelay}) => {
   return (
     <>
-    <div className='dark:test-white group'>
+    <div 
+    data-aos="fade-up" data-aos-delay={aosDelay}
+    className='dark:test-white group'>
         <div className='overflow-hidden'>
             <img src={image} alt="" className='mx-auto h-[320px] w-full  group-hover:scale-105 duration-300' />
        <div className='space-y-2 p-4 ml-6 bg-white dark:bg-slate-950 -translate-y-16  '>
